@@ -8,6 +8,7 @@ LiteLauncher is a lightweight launcher for Minecraft: Java Edition, focused on a
 Official website: https://litelauncher.net
 Discord: https://discord.com/invite/DJ2YYnS8YV
 
+
 ## Repository
 
 - `Launcher/` — the main LiteLauncher client.
