@@ -1,11 +1,11 @@
-<img width="880" height="660" alt="v0 3 132" src="https://github.com/user-attachments/assets/54e88acc-fb17-4a02-9cd0-4c5b28aba748" />
+<img width="880" height="660" alt="LiteLauncher 1.0" src="docs/screenshot.png" />
 
 
 # LiteLauncher
 
 LiteLauncher is a lightweight launcher for Minecraft: Java Edition, focused on a clean interface and straightforward version, profile, instance, loader, and modpack management.
 
-Official website: https://litelauncher.net  
+Official website: https://litelauncher.net
 Discord: https://discord.com/invite/DJ2YYnS8YV
 
 ## Repository
@@ -16,11 +16,36 @@ Discord: https://discord.com/invite/DJ2YYnS8YV
 
 The launcher is developed for **Java 25**. Official installers download and manage the required Java runtime automatically.
 
+## Themes
+
+LiteLauncher comes with four themes: the standard one, Sunset, Sakura, and Ocean. Each has a light and a dark mode. Open **Settings → Themes** to choose a theme or to change its colors; changing a built-in theme creates your own copy.
+
+To add a theme, drop its `.json` file onto the list of themes:
+
+```json
+{
+  "title": "Sakura",
+  "subtitle": "Soft pink",
+  "light": {
+    "ACCENT_GLARE": "#FF9ABB",
+    "ACCENT": "#D8719C",
+    "ACCENT_SHADOW": "#A74D7D"
+  },
+  "dark": {
+    "ACCENT_GLARE": "#FF9ABB",
+    "ACCENT": "#D8719C",
+    "ACCENT_SHADOW": "#A74D7D"
+  }
+}
+```
+
+Only `title` is required. Colors that are not listed stay standard; the theme editor shows the names of all of them.
+
 ## Source availability
 
 The complete LiteLauncher client source is publicly available for transparency, review, local development, and contributions.
 
-LiteLauncher is **source-available, not open source**. The license permits viewing, auditing, local modification, local builds, and GitHub forks for development/contribution purposes, but does **not** permit distributing modified builds, ad-free builds, derivative launchers, or other public distributions without permission.
+LiteLauncher is **source-available**. The license permits viewing, auditing, local modification, local builds, and GitHub forks for development/contribution purposes, but does **not** permit distributing modified builds, derivative launchers, or other public distributions without permission.
 
 See [LICENSE](LICENSE) for the exact terms.
 

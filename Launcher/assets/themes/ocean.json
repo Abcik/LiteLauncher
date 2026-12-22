@@ -1,0 +1,14 @@
+{
+  "title": "Ocean",
+  "subtitle": "Clear blue",
+  "light": {
+    "ACCENT_GLARE": "#5BB9E1",
+    "ACCENT": "#3691C5",
+    "ACCENT_SHADOW": "#20669C"
+  },
+  "dark": {
+    "ACCENT_GLARE": "#5BB9E1",
+    "ACCENT": "#3691C5",
+    "ACCENT_SHADOW": "#20669C"
+  }
+}

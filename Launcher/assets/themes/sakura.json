@@ -1,0 +1,14 @@
+{
+  "title": "Sakura",
+  "subtitle": "Soft pink",
+  "light": {
+    "ACCENT_GLARE": "#FF9ABB",
+    "ACCENT": "#D8719C",
+    "ACCENT_SHADOW": "#A74D7D"
+  },
+  "dark": {
+    "ACCENT_GLARE": "#FF9ABB",
+    "ACCENT": "#D8719C",
+    "ACCENT_SHADOW": "#A74D7D"
+  }
+}

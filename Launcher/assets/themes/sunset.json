@@ -1,0 +1,14 @@
+{
+  "title": "Sunset",
+  "subtitle": "Warm orange",
+  "light": {
+    "ACCENT_GLARE": "#F3A858",
+    "ACCENT": "#D57C2C",
+    "ACCENT_SHADOW": "#AB5118"
+  },
+  "dark": {
+    "ACCENT_GLARE": "#F3A858",
+    "ACCENT": "#D57C2C",
+    "ACCENT_SHADOW": "#AB5118"
+  }
+}
